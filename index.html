@@ -65,7 +65,7 @@ h1,h2,h3{text-wrap:balance}
   <p>Sole designer at IMT Care, handling the CRM, HR and customer apps. I use AI across research, prototyping and specs, and I'm learning to build what I design.</p>
   <div class="btns">
     <a class="btn solid" href="#work">See my work</a>
-    <a class="btn" href="#">Download resume</a>
+    <a class="btn" href="Nihal-Chakrawarti-Resume.pdf" target="_blank" rel="noopener">View resume</a>
   </div>
 </div></section>
 
@@ -86,19 +86,12 @@ h1,h2,h3{text-wrap:balance}
 .card p{margin:0;color:var(--muted)}
 .more{margin-top:auto;padding-top:6px;font-weight:500;align-self:flex-start;border-bottom:1px solid var(--ink);padding-bottom:2px}
 .soon{margin-top:auto;padding-top:6px;color:var(--muted);font-size:14px}
+.soon-card:hover{border-color:var(--line);transform:none}
+.soon-banner{font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.02em;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:14px 28px}
 </style>
 <section class="work" id="work"><div class="wrap">
   <h2>Case studies &amp; projects</h2>
   <div class="grid">
-    <a class="card" href="#">
-      <div class="thumb t1">[PROJECT IMAGE]</div>
-      <div class="body">
-        <div class="cat"><span>[CATEGORY] · AI</span><span class="badge">New</span></div>
-        <h3>[AI PROJECT TITLE]</h3>
-        <p>[One line on what you built with AI and what it changed.]</p>
-        <span class="more">Read case study →</span>
-      </div>
-    </a>
     <a class="card" href="imt-care-case-study.html">
       <div class="thumb t2"><img src="images/imt-care-cover.webp" alt="Policy commissions logged in IMT Care CRM rose from 0.32% to 18%"></div>
       <div class="body">
@@ -108,24 +101,14 @@ h1,h2,h3{text-wrap:balance}
         <span class="more">Read case study →</span>
       </div>
     </a>
-    <a class="card" href="#">
-      <div class="thumb t3">[PROJECT IMAGE]</div>
+    <div class="card soon-card" aria-label="Next case study, coming soon">
+      <div class="thumb t1"><span class="soon-banner">Coming soon</span></div>
       <div class="body">
-        <div class="cat"><span>[CATEGORY]</span></div>
-        <h3>[PROJECT TITLE]</h3>
-        <p>[One line summary.]</p>
-        <span class="soon">Coming soon</span>
+        <div class="cat"><span>Next case study</span></div>
+        <h3>In the works</h3>
+        <p>A new case study is being written up. Check back soon.</p>
       </div>
-    </a>
-    <a class="card" href="#">
-      <div class="thumb t4">[PROJECT IMAGE]</div>
-      <div class="body">
-        <div class="cat"><span>Design systems</span></div>
-        <h3>Minimal Web tokens</h3>
-        <p>Color and token consolidation across a design system.</p>
-        <span class="soon">Coming soon</span>
-      </div>
-    </a>
+    </div>
   </div>
 </div></section>
 </main>
@@ -144,13 +127,11 @@ h1,h2,h3{text-wrap:balance}
 .copy{margin-top:56px;font-size:13px;color:var(--muted)}
 </style>
 <footer class="foot" id="contact"><div class="wrap">
-  <div class="avatar">[PHOTO]</div>
+  <!-- Photo hidden for now: <div class="avatar">[PHOTO]</div> -->
   <div class="hello">let's build something</div>
   <a class="mail" href="mailto:nihalchakrawarti21@gmail.com">nihalchakrawarti21@gmail.com</a>
   <div class="social">
-    <a href="#">LinkedIn</a>
-    <a href="#">[SOCIAL]</a>
-    <a href="#">[SOCIAL]</a>
+    <a href="https://www.linkedin.com/in/nihal-chakrawarti/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   </div>
   <div class="copy">© 2026 Nihal Chakrawarti</div>
 </div></footer>
